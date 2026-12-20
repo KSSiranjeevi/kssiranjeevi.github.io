@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>K. S. Siranjeevi – Senior Data Annotator, QA Lead & Data Analyst | ADAS, AV, Robotics VLA, RLHF</title>
+<meta name="claude:search" content="Professional portfolio of K. S. Siranjeevi, an ADAS and autonomous-driving data annotation specialist and quality lead in Bengaluru. Shows experience in camera, radar and LiDAR annotation, QGIS mapping, robotics VLA labeling, RLHF review, QA and team leadership. Styled as a bird's-eye-view road scene with annotation boxes, similar to a résumé site or career portfolio.">
+<meta name="description" content="Senior Data Annotator, Senior Quality Analyst, Assistant Team Lead and Data Analyst with 8+ years in ADAS, AV, LiDAR, Computer Vision, Robotics VLA/VLM and RLHF data annotation. Immediate joiner.">
+<meta name="keywords" content="Senior Data Annotator, Quality Analyst, Assistant Team Lead, POD Lead, Data Analyst, ADAS, Autonomous Vehicles, LiDAR, Radar, Computer Vision, Robotics VLA, VLM, RLHF, QGIS, CVAT, Kognic, Labelbox">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f5f6; --surface:#ffffff; --ink:#1c2230; --muted:#596175; --line:#d9dde3;
+  --lane:#e8a900; --lane-ink:#5a4200; --radar:#0b7f82; --asphalt:#1c2230; --asphalt-2:#2a3244; --on-asphalt:#eef1f5;
+  --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif; --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12161f; --surface:#1a2030; --ink:#e9edf3; --muted:#9aa4b8; --line:#2c3446;
+  --lane:#f2b705; --lane-ink:#f2d98a; --radar:#3fc1c4; --asphalt:#0c0f16; --asphalt-2:#1a2030; --on-asphalt:#eef1f5;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12161f; --surface:#1a2030; --ink:#e9edf3; --muted:#9aa4b8; --line:#2c3446;
+  --lane:#f2b705; --lane-ink:#f2d98a; --radar:#3fc1c4; --asphalt:#0c0f16; --asphalt-2:#1a2030; --on-asphalt:#eef1f5;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lane);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0;letter-spacing:-.01em}
+/* top bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--asphalt);color:var(--on-asphalt)}
+.bar .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;height:52px}
+.bar b{font:700 17px var(--head)}
+.bar nav{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
+.bar nav a{font-size:14px;text-decoration:none;opacity:.85;white-space:nowrap}
+.bar nav a:hover{opacity:1;text-decoration:underline;text-decoration-color:var(--lane);text-underline-offset:6px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--asphalt);z-index:30}
+/* hero */
+.hero{background:var(--asphalt);color:var(--on-asphalt);padding:56px 0 0;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.hero h1{font-size:clamp(40px,7vw,76px);font-weight:800}
+.hero .role{font:600 clamp(18px,2.4vw,24px)/1.3 var(--head);color:var(--lane);margin:14px 0 18px}
+.hero p{max-width:56ch;color:#c9d0dc;margin:0 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.chips li{border:1px solid #46506a;border-radius:4px;padding:3px 10px;font-size:13.5px;color:#dde3ec}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--lane)}
+.btn.p{background:var(--lane);color:#231a00}
+.btn.s{color:var(--on-asphalt)}
+.btn:hover{filter:brightness(1.1)}
+.scene{width:100%;height:auto;display:block}
+.facts{display:grid;grid-template-columns:repeat(5,1fr);margin-top:44px;border-top:1px solid #3a4360}
+.facts div{padding:18px 14px 22px 0}
+.facts div+div{padding-left:18px;border-left:1px solid #3a4360}
+.facts strong{display:block;font:800 30px var(--head);color:#fff}
+.facts span{font-size:13.5px;color:#aab3c5;line-height:1.35;display:block}
+/* sections */
+section{padding:64px 0}
+section+section{border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,40px);font-weight:700;margin-bottom:10px}
+.lede{color:var(--muted);max-width:64ch;margin:0 0 30px}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);background:var(--surface)}
+.roles div{padding:20px 20px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.roles div:nth-child(3n){border-right:0}.roles div:nth-last-child(-n+3){border-bottom:0}
+.roles h3{font-size:19px;margin-bottom:6px}
+.roles p{margin:0;font-size:15px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 40px}
+.cap{border-top:3px solid var(--ink);padding-top:12px}
+.cap:nth-child(3n+2){border-top-color:var(--radar)}.cap:nth-child(3n){border-top-color:var(--lane)}
+.cap h3{font-size:20px;margin-bottom:6px}
+.cap p{margin:0;color:var(--muted);font-size:15.5px}
+.tl{list-style:none;margin:0;padding:0 0 0 26px;border-left:3px dashed var(--lane)}
+.tl li{position:relative;padding:0 0 38px}
+.tl li::before{content:"";position:absolute;left:-35px;top:6px;width:14px;height:14px;background:var(--lane);border:3px solid var(--bg);border-radius:50%}
+.tl .when{font-size:14px;color:var(--muted);font-weight:500}
+.tl h3{font-size:22px;margin:2px 0}
+.tl .org{font-weight:600;color:var(--radar);margin-bottom:8px}
+.tl ul{margin:0;padding-left:18px}.tl li li{padding:0 0 6px}.tl li li::before{display:none}
+.tl ul li{position:static}
+.tl ul li::before{content:none}
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.work article{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--lane);padding:22px}
+.work h3{font-size:20px;margin-bottom:8px}.work p{margin:0 0 8px;font-size:15.5px}
+.work .res{color:var(--lane-ink);font-weight:600;font-size:15px}
+.tools{display:grid;grid-template-columns:150px 1fr;gap:12px 24px;margin:0}
+.tools dt{font-weight:600}.tools dd{margin:0;color:var(--muted)}
+.note{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--radar);padding:16px 20px;font-size:14.5px;color:var(--muted);margin-top:30px}
+.contact{background:var(--asphalt);color:var(--on-asphalt)}
+.contact h2{color:#fff}.contact .lede{color:#b9c1d0}
+.contact ul{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:8px}
+.contact a{text-decoration-color:var(--lane);text-underline-offset:4px}
+footer{padding:20px 0;font-size:13.5px;color:var(--muted)}
+.theme{background:none;border:1px solid #46506a;color:inherit;border-radius:4px;padding:4px 10px;font:inherit;font-size:13px;cursor:pointer}
+@media (max-width:860px){
+  .hero .grid{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,1fr)}.facts div+div{border-left:0;padding-left:0}
+  .facts div:nth-child(even){padding-left:18px;border-left:1px solid #3a4360}
+  .roles{grid-template-columns:1fr}.roles div{border-right:0!important;border-bottom:1px solid var(--line)!important}
+  .cols,.work{grid-template-columns:1fr}.tools{grid-template-columns:1fr;gap:2px}.tools dd{margin-bottom:12px}
+}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+.tabs button{font:600 14.5px var(--body);padding:9px 14px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:4px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--asphalt);color:var(--on-asphalt);border-color:var(--asphalt);box-shadow:inset 0 -4px 0 var(--lane)}
+.panel{background:var(--surface);border:1px solid var(--line);padding:24px}
+.panel[hidden]{display:none}
+.panel h3{font-size:21px;margin-bottom:6px}.panel>p{margin:0 0 14px;color:var(--muted);font-size:15.5px}
+.tw{overflow-x:auto}
+.panel table{border-collapse:collapse;width:100%;min-width:520px;font-size:14.5px}
+.panel th,.panel td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.panel th{font-weight:600;color:var(--muted);font-size:13.5px}
+.panel td:first-child{font-weight:600;white-space:nowrap;padding-right:18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px}
+.two h4{font:700 16px var(--head);margin:0 0 6px}
+.panel pre{margin:0;background:var(--asphalt);color:var(--on-asphalt);padding:14px;overflow-x:auto;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;border-radius:4px}
+.panel ul{margin:0;padding-left:18px;font-size:15px}.panel li{margin-bottom:5px}
+.eg{font-size:13.5px;color:var(--lane-ink);font-weight:600;margin-top:14px}
+.ch text{fill:var(--muted);font:11px var(--body)}.ch .ax{stroke:var(--line)}.ch .ln{stroke:var(--radar);fill:none;stroke-width:3}.ch .tg{stroke:var(--lane);stroke-dasharray:5 4}.ch .dot{fill:var(--radar)}.ch .bar{fill:var(--lane)}
+@media (max-width:860px){.two{grid-template-columns:1fr}}
+@media print{
+  .bar,.theme,body::before{display:none}.hero,.contact{background:#fff!important;color:#000!important}
+  .hero h1,.hero p,.hero .role,.contact h2,.facts strong{color:#000!important}section{padding:24px 0;break-inside:avoid}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <b>K. S. Siranjeevi</b>
+  <nav aria-label="Sections"><a href="#roles">Roles</a><a href="#skills">Expertise</a><a href="#experience">Experience</a><a href="#examples">Worked examples</a><a href="#work">Selected work</a><a href="#tools">Tools</a><a href="#contact">Contact</a></nav>
+  <button class="theme" id="themeBtn" type="button" aria-label="Toggle dark mode">Dark / Light</button>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div class="grid">
+    <div>
+      <h1>K. S. Siranjeevi</h1>
+      <div class="role">Senior Data Annotator · Quality Analyst · Assistant Team Lead</div>
+      <p>I turn raw camera, radar and LiDAR drives into accurate training data for autonomous driving, robotics VLA/VLM and RLHF programmes. 8+ years across annotation, triage, QA and leading teams of 30+. Based in Bengaluru, immediate joiner, open to relocation and remote.</p>
+      <ul class="chips" aria-label="Key skills">
+        <li>ADAS / AV</li><li>LiDAR &amp; Radar</li><li>Computer Vision</li><li>Robotics VLA / VLM</li><li>RLHF &amp; LLM evaluation</li><li>QA / QC / RCA / CAPA</li><li>QGIS mapping</li><li>Excel · SQL · Python</li>
+      </ul>
+      <div class="cta">
+        <a class="btn p" href="mailto:siranjeeviks12@gmail.com">Email me</a>
+        <a class="btn s" href="https://www.linkedin.com/in/siranjeevi-k-s-b3b20a115/" rel="noopener">LinkedIn</a>
+        <a class="btn s" href="https://github.com/KSSiranjeevi/annotation" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <svg class="scene" viewBox="0 0 420 420" role="img" aria-label="Illustration of a bird's-eye road scene with labelled cars, a pedestrian, a cut-in event and parking slots">
+      <rect width="420" height="420" fill="#242c3e"/>
+      <rect x="40" y="0" width="250" height="420" fill="#161b27"/>
+      <line x1="40" y1="0" x2="40" y2="420" stroke="#e8a900" stroke-width="3"/>
+      <line x1="290" y1="0" x2="290" y2="420" stroke="#e8a900" stroke-width="3"/>
+      <g stroke="#cfd6e2" stroke-width="3" stroke-dasharray="26 22" opacity=".8"><line x1="123" y1="0" x2="123" y2="420"/><line x1="207" y1="0" x2="207" y2="420"/></g>
+      <!-- parking slots -->
+      <g stroke="#7f8aa3" stroke-width="2" fill="none"><rect x="305" y="40" width="85" height="46"/><rect x="305" y="86" width="85" height="46"/><rect x="305" y="132" width="85" height="46"/></g>
+      <rect x="313" y="92" width="60" height="34" rx="6" fill="#7f8aa3" opacity=".55"/>
+      <g fill="none" stroke="#3fc1c4" stroke-width="2.5"><rect x="305" y="40" width="85" height="46" stroke-dasharray="5 4"/></g>
+      <g fill="#3fc1c4"><circle cx="305" cy="40" r="4"/><circle cx="390" cy="40" r="4"/><circle cx="390" cy="86" r="4"/><circle cx="305" cy="86" r="4"/></g>
+      <text x="305" y="32" fill="#3fc1c4" font-size="12" font-family="IBM Plex Sans,sans-serif">free slot</text>
+      <!-- vehicles -->
+      <rect x="62" y="70" width="46" height="82" rx="9" fill="#8895ad"/><rect x="56" y="62" width="58" height="98" fill="none" stroke="#f2b705" stroke-width="2.5"/>
+      <rect x="56" y="44" width="58" height="18" fill="#f2b705"/><text x="61" y="58" font-size="12" font-weight="600" fill="#231a00" font-family="IBM Plex Sans,sans-serif">car #12</text>
+      <rect x="145" y="150" width="46" height="82" rx="9" fill="#8895ad"/><rect x="139" y="142" width="58" height="98" fill="none" stroke="#f2b705" stroke-width="2.5" stroke-dasharray="7 4"/>
+      <rect x="139" y="124" width="104" height="18" fill="#f2b705"/><text x="144" y="138" font-size="12" font-weight="600" fill="#231a00" font-family="IBM Plex Sans,sans-serif">truck · cut-in</text>
+      <path d="M215 212 C205 190 190 190 170 170" stroke="#3fc1c4" stroke-width="2.5" fill="none" stroke-dasharray="4 4"/>
+      <!-- ego -->
+      <rect x="226" y="290" width="46" height="82" rx="9" fill="#e8a900"/><text x="233" y="338" font-size="12" font-weight="700" fill="#231a00" font-family="IBM Plex Sans,sans-serif">EGO</text>
+      <path d="M249 290 L196 190 M249 290 L302 190" stroke="#3fc1c4" stroke-width="1.5" opacity=".6"/>
+      <!-- pedestrian -->
+      <circle cx="330" cy="275" r="7" fill="#dde3ec"/><rect x="318" y="262" width="24" height="26" fill="none" stroke="#3fc1c4" stroke-width="2.5"/>
+      <rect x="318" y="244" width="62" height="18" fill="#3fc1c4"/><text x="322" y="258" font-size="12" font-weight="600" fill="#08262a" font-family="IBM Plex Sans,sans-serif">ped · 0.9</text>
+      <text x="14" y="408" fill="#aab3c5" font-size="11" font-family="IBM Plex Sans,sans-serif">Illustrative scene, not client data</text>
+    </svg>
+  </div>
+  <div class="facts">
+    <div><strong>8+ yrs</strong><span>automotive and AI data annotation</span></div>
+    <div><strong>30+</strong><span>annotators, QCs and QAs led</span></div>
+    <div><strong>98%+</strong><span>reported accuracy on AV client projects</span></div>
+    <div><strong>120+</strong><span>people trained through KT</span></div>
+    <div><strong>99.5%</strong><span>on egocentric robot VLM labeling</span></div>
+  </div>
+</div></div>
+
+<section id="roles"><div class="wrap">
+  <h2>Roles I am targeting</h2>
+  <p class="lede">Hands-on annotation and quality work, plus the team leadership and reporting to run it at scale.</p>
+  <div class="roles">
+    <div><h3>Senior Data Annotator</h3><p>2D/3D, segmentation, tracking, keypoints, point-cloud, egocentric VLM labeling and captioning.</p></div>
+    <div><h3>Senior Quality Analyst</h3><p>Audits, defect triage, RCA and CAPA, IAA, calibration, golden sets, guideline and SOP updates.</p></div>
+    <div><h3>Assistant Team Lead / POD Lead</h3><p>Task allocation, shift planning, KT, mentoring, SLA and TAT tracking, client and vendor calls.</p></div>
+    <div><h3>Supervisor</h3><p>Production and quality governance, escalations, attendance and productivity, attrition control.</p></div>
+    <div><h3>Data Analyst</h3><p>Excel and Google Sheets dashboards, defect density, KPI reporting, SQL and Python for data checks.</p></div>
+    <div><h3>RLHF / LLM Data Specialist</h3><p>Human-in-the-loop model output review, rubric-based evaluation, edge-case resolution, feedback loops.</p></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Expertise</h2>
+  <p class="lede">Multi-sensor perception data, from first label to final QA sign-off.</p>
+  <div class="cols">
+    <div class="cap"><h3>AV / ADAS triage and analysis</h3><p>Categorize, prioritize and classify drive events. Find false positives, false negatives, missed detections and tracking errors. Assign severity and investigate root causes.</p></div>
+    <div class="cap"><h3>Camera, Radar, LiDAR and fusion</h3><p>2D boxes, 3D cuboids and cylindrical cuboids, point-cloud annotation, Radar event handling with camera fusion, LLF road-boundary and semantic annotation.</p></div>
+    <div class="cap"><h3>Segmentation and tracking</h3><p>Semantic, instance and panoptic segmentation, polygons, keypoints, ego-lane polylines, track IDs, MOT export, keyframe interpolation, camera blockage.</p></div>
+    <div class="cap"><h3>Driving scenario knowledge</h3><p>Cut-ins and cut-outs, lane changes, braking, intersections, pedestrian crossings, obstacle avoidance, 3D orientation, depth and yaw/pitch/roll.</p></div>
+    <div class="cap"><h3>GIS mapping with QGIS</h3><p>Road-boundary digitization, lane geometry, polylines and splines for LiDAR datasets, and BEV parking-space maps with spatial accuracy checks.</p></div>
+    <div class="cap"><h3>Robotics VLA / VLM and GenAI data</h3><p>First-person egocentric robot video labeling, human-object interaction, temporal segmentation, action annotation, scene captioning, rubric-based review.</p></div>
+    <div class="cap"><h3>Quality and process</h3><p>QA audits, item and attribute checks, RCA, CAPA, IAA, calibration, Auto-QC, SOPs, taxonomy, rubrics, SLA agreements, audit readiness, data security.</p></div>
+    <div class="cap"><h3>Leadership and reporting</h3><p>Team handling, onboarding, one-on-one feedback, performance reviews, JIRA and Agile, Excel and Google Sheets dashboards, international client calls.</p></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lede">Eight years from customer service to leading an ADAS annotation team.</p>
+  <ol class="tl">
+    <li><div class="when">Jul 2022 – Feb 2026 · Bengaluru</div><h3>Associate Engineer, ADAS Data Annotation / Assistant Team Lead</h3><div class="org">AUMOVIO Automotive Mobility (formerly Continental)</div>
+      <ul>
+        <li>Led day-to-day operations of a 30+ member annotation and QA team on sensor-fusion datasets, with work allocation, shift plans and SLA tracking.</li>
+        <li>Triaged drive data across Camera, Radar and LiDAR and ran RCA and CAPA, turning findings into guideline updates and retraining.</li>
+        <li>Delivered KT to 120+ people (70+ 3D LiDAR annotators, 30+ internal members, 20+ vendor resources) and improved new-joiner ramp-up by 30%.</li>
+        <li>Piloted an in-house 3D LiDAR tool, captured requirements and raised team accuracy to 98%+.</li>
+        <li>Reviewed model outputs in a human-in-the-loop flow and fed corrected labels back to Product and Software Engineering.</li>
+      </ul></li>
+    <li><div class="when">6-month contract · Remote</div><h3>Multimodal Video and Robot VLM Labeling Specialist</h3><div class="org">Independent AI / Computer Vision contractor (6 months)</div>
+      <ul><li>Delivered egocentric robot VLM labeling for GenAI training data at 99.5% accuracy: keypoints, temporal segments, keyframes, action annotation, scene captions and custom taxonomy guidance.</li></ul></li>
+    <li><div class="when">Freelance · Remote</div><h3>Computer Vision Annotator, Fish Seeding project</h3><div class="org">2D bounding box and object tracking in CVAT</div>
+      <ul><li>Annotated 35,000+ boxes at 99.75% accuracy with track IDs, self-reviewed every batch and exported to MOT format.</li></ul></li>
+    <li><div class="when">Jul 2018 – Jun 2022 · Bengaluru</div><h3>Engineer, Senior Data Annotation Specialist / Quality Analyst</h3><div class="org">Continental Autonomous Mobility</div>
+      <ul>
+        <li>Led a 12-member quality and triage squad. Pre-validation checklists cut dataset re-triage by 35%.</li>
+        <li>Validated 3,000+ multi-sensor frames a week and tracked defect density for 25+ annotators; targeted retraining reduced rework by 20%.</li>
+        <li>Resolved 150+ JIRA tickets across Agile sprints and coordinated final QA sign-off against client taxonomy and SLAs.</li>
+      </ul></li>
+    <li><div class="when">Jan 2017 – Jan 2018 · Bengaluru</div><h3>Customer Service Representative</h3><div class="org">Firstsource Solutions</div>
+      <ul><li>Raised First-Call Resolution by 25% and kept 100% CRM audit documentation accuracy.</li></ul></li>
+  </ol>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <p class="lede">Project areas from my professional roles, described without confidential client details. The worked examples above show how I approach them.</p>
+  <div class="work">
+    <article><h3>Radar event labelling with camera fusion</h3><p>Labelled cut-in, cut-out and approaching events, checking event boundaries, target association and temporal consistency.</p><p class="res">Focus: edge cases and tracking continuity</p></article>
+    <article><h3>QGIS lane and BEV parking maps</h3><p>Digitized road boundaries and lane geometry for LiDAR datasets and built parking-space maps with slot boundaries, corners and orientation.</p><p class="res">Focus: spatial and category accuracy</p></article>
+    <article><h3>Panoptic and instance segmentation</h3><p>Highway and regional camera scenes with vehicles, pedestrians, cyclists, signs and lights, plus road and ego-lane polylines.</p><p class="res">Focus: class IDs, instance IDs, overlaps</p></article>
+    <article><h3>Quality system for a 30+ person team</h3><p>Audit sampling, defect categories and severity, calibration, golden samples and Excel dashboards that drove retraining and SOP changes.</p><p class="res">Result: 98%+ reported project accuracy</p></article>
+  </div>
+</div></section>
+
+<section id="examples"><div class="wrap">
+  <h2>Worked examples</h2>
+  <p class="lede">How I handle the work, shown with short illustrative examples. Numbers are sample data for demonstration, not client results.</p>
+  <div class="tabs" role="tablist" aria-label="Worked examples">
+    <button role="tab" id="t0" aria-controls="p0" aria-selected="true">ADAS annotation</button>
+    <button role="tab" id="t1" aria-controls="p1" aria-selected="false">Quality</button>
+    <button role="tab" id="t2" aria-controls="p2" aria-selected="false">Project handling</button>
+    <button role="tab" id="t3" aria-controls="p3" aria-selected="false">Team and operations</button>
+    <button role="tab" id="t4" aria-controls="p4" aria-selected="false">Data analytics</button>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0">
+    <h3>Labelling a cut-in event with Radar and camera</h3>
+    <p>An ACC cut-in is only usable for training if the start, end and target are unambiguous.</p>
+    <div class="tw"><table><thead><tr><th>Step</th><th>What I check</th></tr></thead><tbody>
+      <tr><td>Event start</td><td>First frame where the target body crosses the lane marking toward the ego lane.</td></tr>
+      <tr><td>Target association</td><td>Same Radar track ID and camera object ID through the whole event.</td></tr>
+      <tr><td>Event end</td><td>Target settles in the ego lane. If it leaves again, relabel as cut-out.</td></tr>
+      <tr><td>Edge cases</td><td>Occlusion, ghost targets, aborted lane change, curved roads, merging traffic.</td></tr>
+      <tr><td>Hand-off</td><td>Frame range, target ID, notes on doubt, reviewer sign-off.</td></tr>
+    </tbody></table></div>
+    <div class="two">
+      <div><h4>BEV parking slots</h4><ul><li>All four corner points present and ordered the same way.</li><li>Slot type and orientation match the taxonomy.</li><li>Neighbouring slots share edges with no gaps or overlaps.</li><li>Occupied and free states agree with the camera view.</li></ul></div>
+      <div><h4>Panoptic segmentation</h4><ul><li>Every pixel has one class: stuff (road, sky) or thing (car, pedestrian).</li><li>Each thing has its own instance ID, kept unique across frames.</li><li>Boundaries follow the object edge, with no overlap between instances.</li><li>Occluded objects keep the same ID when they reappear.</li></ul></div>
+    </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+    <h3>A defect system the whole team can use</h3>
+    <p>Clear categories and severity make audits comparable and feedback specific.</p>
+    <div class="tw"><table><thead><tr><th>Defect</th><th>Severity</th><th>Example</th><th>Action</th></tr></thead><tbody>
+      <tr><td>Missed object</td><td>Critical</td><td>Pedestrian not labelled</td><td>Rework batch, same-day feedback</td></tr>
+      <tr><td>Class error</td><td>Major</td><td>Van labelled as car</td><td>Fix, add to calibration set</td></tr>
+      <tr><td>Track ID switch</td><td>Major</td><td>ID changes after occlusion</td><td>Fix track, review similar tasks</td></tr>
+      <tr><td>Geometry</td><td>Minor</td><td>Cuboid yaw off by a few degrees</td><td>Fix, coach if repeated</td></tr>
+      <tr><td>Attribute</td><td>Minor</td><td>Wrong occlusion level</td><td>Fix, guideline reminder</td></tr>
+    </tbody></table></div>
+    <div class="two">
+      <div><h4>RCA example (5 whys, short)</h4><ul><li><b>Problem:</b> partly hidden pedestrians missed.</li><li><b>Cause:</b> guideline silent on objects more than half hidden.</li><li><b>Corrective:</b> add the rule, post 5 golden samples.</li><li><b>Preventive:</b> include the case in new-joiner KT.</li><li><b>Verify:</b> track the defect for the next 2 weekly audits.</li></ul></div>
+      <div><h4>Quality metric, defined</h4><ul><li>Accuracy = items passed ÷ items audited, per sampled batch.</li><li>State sample size, period and how rework is counted.</li><li>Calibrate reviewers with golden samples and inter-annotator agreement.</li></ul></div>
+    </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+    <h3>From intake to hand-off</h3>
+    <p>Delivery stays predictable when each stage has an owner and an output.</p>
+    <div class="tw"><table><thead><tr><th>Stage</th><th>What I do</th><th>Output</th></tr></thead><tbody>
+      <tr><td>1. Intake</td><td>Read the guideline, confirm taxonomy, volume and deadline with the client.</td><td>Scope and open questions</td></tr>
+      <tr><td>2. Pilot</td><td>Small batch, compare annotators, resolve unclear rules.</td><td>Updated guideline, golden samples</td></tr>
+      <tr><td>3. Production</td><td>Allocate by skill, track throughput and TAT daily.</td><td>Daily status</td></tr>
+      <tr><td>4. Audit</td><td>Sample, categorize defects, run RCA, retrain.</td><td>Quality report, CAPA</td></tr>
+      <tr><td>5. Hand-off</td><td>Final QA sign-off, export in client format, archive files.</td><td>Delivery note</td></tr>
+    </tbody></table></div>
+    <p class="eg">Risk example: volume rises 20% mid-week. Re-balance tasks, add a short extra shift, and tell the client on day one what it means for TAT.</p>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+    <h3>Planning capacity for a 30-person team</h3>
+    <p>Simple arithmetic keeps promises realistic.</p>
+    <pre>Daily capacity = people × productive hours × tasks per hour × (1 − rework rate)
+              = 30 × 6.5 × 8 × 0.95
+              ≈ 1,480 tasks per day   (sample numbers)</pre>
+    <div class="two">
+      <div><h4>KT and onboarding plan</h4><ul><li><b>Week 1:</b> guideline, tool, taxonomy, golden samples.</li><li><b>Week 2:</b> supervised production with same-day review.</li><li><b>Weeks 3–4:</b> sampled audits, targeted feedback.</li><li><b>Exit check:</b> first-pass quality at project level.</li></ul></div>
+      <div><h4>Daily operating rhythm</h4><ul><li>Huddle: yesterday’s defects, today’s priorities, blockers.</li><li>Mid-shift check of TAT against plan.</li><li>One-on-one feedback using audit examples.</li><li>Weekly client call with KPIs and risks.</li></ul></div>
+    </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+    <h3>Turning audit data into decisions</h3>
+    <p>Sample dashboard views I build in Excel or Google Sheets. Sample data only.</p>
+    <div class="two" style="margin-top:0">
+      <div><h4>Weekly accuracy vs 98% target</h4>
+        <svg class="ch" viewBox="0 0 280 130" role="img" aria-label="Line chart of weekly accuracy rising from 95.8 to 98.6 percent over eight weeks, crossing the 98 percent target in week 5"><line class="ax" x1="20" y1="115" x2="270" y2="115"/><line class="tg" x1="20" y1="35" x2="270" y2="35"/><text x="22" y="30">target 98%</text><polyline class="ln" points="20,90 54,75 88,57 122,45 156,37 190,30 224,25 258,20"/><g class="dot"><circle cx="20" cy="90" r="3.5"/><circle cx="258" cy="20" r="3.5"/></g><text x="14" y="128">W1</text><text x="250" y="128">W8</text><text x="26" y="84">95.8</text><text x="232" y="14">98.6</text></svg></div>
+      <div><h4>Defects by category (share of total)</h4>
+        <svg class="ch" viewBox="0 0 280 130" role="img" aria-label="Bar chart: class error 34 percent, missed object 28, geometry 22, track ID 10, attribute 6"><text x="0" y="20">Class error</text><rect class="bar" x="80" y="9" width="150" height="15"/><text x="236" y="20">34%</text><text x="0" y="42">Missed object</text><rect class="bar" x="80" y="31" width="123" height="15"/><text x="209" y="42">28%</text><text x="0" y="64">Geometry</text><rect class="bar" x="80" y="53" width="97" height="15"/><text x="183" y="64">22%</text><text x="0" y="86">Track ID</text><rect class="bar" x="80" y="75" width="44" height="15"/><text x="130" y="86">10%</text><text x="0" y="108">Attribute</text><rect class="bar" x="80" y="97" width="26" height="15"/><text x="112" y="108">6%</text></svg></div>
+    </div>
+    <p class="eg">Reading it: class errors lead, so the next retraining focuses on similar vehicle classes.</p>
+    <div class="two">
+      <div><h4>SQL: defect rate per annotator</h4><pre>SELECT annotator_id,
+  COUNT(*) AS audited,
+  SUM(defects) AS defects,
+  ROUND(100.0*SUM(defects)/COUNT(*),1) AS defect_rate
+FROM audits
+WHERE audit_date &gt;= '2026-01-01'
+GROUP BY annotator_id
+ORDER BY defect_rate DESC;</pre></div>
+      <div><h4>Excel / Sheets: pass rate</h4><pre>=1-COUNTIF(D:D,"Fail")/COUNTA(D:D)</pre><ul style="margin-top:12px"><li>Also tracked: throughput, TAT adherence, rework rate, defect density, agreement between reviewers.</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="tools"><div class="wrap">
+  <h2>Tools and formats</h2>
+  <dl class="tools" style="margin-top:22px">
+    <dt>Annotation</dt><dd>CVAT, Kognic, Labelbox, Supervisely, Label Studio, Roboflow, COLT, LabelImg, LabelMe (SuperAnnotate: quick to adopt)</dd>
+    <dt>GIS</dt><dd>QGIS</dd>
+    <dt>Data and reporting</dt><dd>Advanced Excel, Google Sheets, SQL, Python, JIRA, Agile</dd>
+    <dt>Formats</dt><dd>COCO, YOLO, Pascal VOC, MOT, JSON, HDF5</dd>
+    <dt>Learning</dt><dd>Certificate Program in AI &amp; Machine Learning, IIT Patna × Masai (2026, in progress)</dd>
+    <dt>Education</dt><dd>MCA and BCA, Bangalore University</dd>
+    <dt>Languages</dt><dd>English, Kannada, Tamil, Telugu, Hindi</dd>
+  </dl>
+  <p class="note">Scope: my work is annotation, triage, data validation, quality and team operations. I do not claim deep-learning model training or production computer-vision software engineering. Visuals on this page are illustrative and contain no client data. The 98%+ figure is self-reported; I am glad to explain how it was measured.</p>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Let’s talk</h2>
+  <p class="lede">Available immediately for Senior Annotator, QA, Team Lead, POD Lead and Data Analyst roles in AI, ADAS and robotics.</p>
+  <ul>
+    <li>Email: <a href="mailto:siranjeeviks12@gmail.com">siranjeeviks12@gmail.com</a></li>
+    <li>Phone: <a href="tel:+917676985471">+91 7676985471</a></li>
+    <li>LinkedIn: <a href="https://www.linkedin.com/in/siranjeevi-k-s-b3b20a115/" rel="noopener">linkedin.com/in/siranjeevi-k-s-b3b20a115</a></li>
+    <li>GitHub: <a href="https://github.com/KSSiranjeevi/annotation" rel="noopener">github.com/KSSiranjeevi/annotation</a></li>
+  </ul>
+  <a class="btn p" href="mailto:siranjeeviks12@gmail.com?subject=Opportunity%20for%20Siranjeevi">Send an email</a>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 K. S. Siranjeevi · Bengaluru, India</div></footer>
+<script>
+(function(){var t=[].slice.call(document.querySelectorAll('.tabs [role=tab]'));t.forEach(function(x,i){x.addEventListener('click',function(){t.forEach(function(y,j){y.setAttribute('aria-selected',i===j);document.getElementById('p'+j).hidden=i!==j;});});x.addEventListener('keydown',function(e){var n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:null;if(n===null)return;n=(n+t.length)%t.length;t[n].focus();t[n].click();});});})();
+(function(){var b=document.getElementById('themeBtn'),r=document.documentElement;
+b.addEventListener('click',function(){var d=r.getAttribute('data-theme')==='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',d?'light':'dark');});})();
+</script>
+</body>
+</html>
